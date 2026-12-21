@@ -13,7 +13,7 @@
 
 // ifeval:: {docdate} {localdate} < 2026-10-01
 
-[IMPORTANT]
+[CAUTION]
 ====
 **Your android phone is about to https://keepandroidopen.org[stop being yours], starting 2027.**
 
